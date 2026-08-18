@@ -1,3 +1,5 @@
+
+
 ### Short Text Similarity with word embedding vectors
 
 ----
@@ -6,7 +8,7 @@ Quick Implementation of STS model as described in [Tom Kenter & Maarten de Rijke
 
 > Caution: Few assumptions were made as they were a bit unclear in the paper
 
-`KenterSTS` module in `sts.py` has short python doc referring to hyperparams in paper
+`KenterSTS` class in `sts.py` has short python doc referring to hyperparams in paper
 
 See `main` part of `sts.py` for sample usage
 
@@ -43,4 +45,3 @@ This module works with dense vectors only!
 Considering the default params generate about 15 feature per pair this shouldn't be a problem for moderately large datasets
 
 If you are increasing bins and have a huge dataset, consider modifying the code to work with sparse matrices.
-
